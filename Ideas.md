@@ -1,9 +1,11 @@
-# Pro-social Ideas Marketplace
+# Meta: Pro-social Ideas Marketplace
 
 A feed or a database of cool projects that would have a positive social impact. They could be annotated by problem area, and maybe even by time commitment. People could publish things to it, project managers could curate it, and volunteers could execute. Basically like a real agile workflow, where the people are the stakeholders, there are some full-time product people prioritizing, and the socially conscious technical people (of which there is an abundance) are the scrum team
 
 * https://omdena.com/
 * https://www.ycombinator.com/rfs/
+* https://80000hours.org/problem-profiles/
+* 
 
 # A Better Pocket
 

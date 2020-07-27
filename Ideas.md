@@ -22,3 +22,7 @@ Combine housing price model from Zillow with [flood risk data](https://firststre
 
 * https://realestate.usnews.com/real-estate/articles/how-climate-change-could-impact-your-home-value
 * https://www.heitman.com/news/climate-risk-and-real-estate-investment-decision-making/
+
+# Death in the Digital Age
+
+What happens to your digital self after you die? What happens to all the various accounts, both financial and otherwise? How can the bereaved access your email? Your cell phone? Are there analogues in the physical world we could emulate?

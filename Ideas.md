@@ -5,7 +5,7 @@ A feed or a database of cool projects that would have a positive social impact. 
 * https://omdena.com/
 * https://www.ycombinator.com/rfs/
 * https://80000hours.org/problem-profiles/
-* 
+* https://www.datakind.org/ exists but its very in-person based
 
 # A Better Pocket
 

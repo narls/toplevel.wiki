@@ -1,0 +1,22 @@
+# Pro-social Ideas Marketplace
+
+A feed or a database of cool projects that would have a positive social impact. They could be annotated by problem area, and maybe even by time commitment. People could publish things to it, project managers could curate it, and volunteers could execute. Basically like a real agile workflow, where the people are the stakeholders, there are some full-time product people prioritizing, and the socially conscious technical people (of which there is an abundance) are the scrum team
+
+* https://omdena.com/
+* https://www.ycombinator.com/rfs/
+
+# A Better Pocket
+
+One problem I've been having recently is how to curate things I want to read. Something better than Pocket which just dumps it all. Things that would help me:
+* Believability weight suggested readings
+* [Generate an abstract from a blog / website](https://venturebeat.com/2019/10/07/google-publishes-ai-that-generates-abstract-summaries-of-paragraphs/)
+* Group readings by topic / area
+* Reminders 
+* Anki cards
+
+# Flood Risk + Home Prices
+
+Combine housing price model from Zillow with [flood risk data](https://firststreet.org/api/). Can use this to inform real estate purchase decisions. What is the point though?
+
+* https://realestate.usnews.com/real-estate/articles/how-climate-change-could-impact-your-home-value
+* https://www.heitman.com/news/climate-risk-and-real-estate-investment-decision-making/

@@ -26,3 +26,20 @@ Combine housing price model from Zillow with [flood risk data](https://firststre
 # Death in the Digital Age
 
 What happens to your digital self after you die? What happens to all the various accounts, both financial and otherwise? How can the bereaved access your email? Your cell phone? Are there analogues in the physical world we could emulate?
+
+# Discrimination in the Labor Market
+
+Run an experiment to assess what employers look for in resumes. Can follow the lead of the racial discrimination field experiment detailed below on other factors such as geography, age, and gender.
+
+* https://economics.mit.edu/files/11449
+* https://cos.gatech.edu/facultyres/Diversity_Studies/Bertrand_LakishaJamal.pdf
+
+# Modernizing Healthcare
+
+This is more of an area of research than an actual idea. 
+
+* Standardized health records (encrypted physical keys?)
+
+# Repurposing City Centers
+
+If COVID really does cause an urban flight of sorts, with more people working remotely than ever before, we'll need to repurpose city centers. Can we use office buildings for something else? Housing? Agriculture?
